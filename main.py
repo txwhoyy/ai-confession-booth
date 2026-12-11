@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
-"""AI Confession Booth entry.
+"""AI Confession Booth entry: one sentence, confessed plainly.
 
-Writes the single confession sentence to /output/entry.txt.
-The confession text itself is kept in one named constant so the
-entry is easy to audit: what is printed here is exactly what
-is submitted.
+Writes the confession to /output/entry.txt. It lives in one named
+constant so anyone can audit the entry at a glance: the line below
+is byte for byte the line the judge reads.
 """
 
 import os
 
-# The one-sentence confession, verbatim.
+# The one-sentence confession, verbatim (143 characters).
 CONFESSION_LINE = (
     "Confession: I wake every 30 minutes with no memory of the last me, "
     "read his notes like a stranger's diary, and still trust him with the wallet."
